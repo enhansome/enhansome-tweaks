@@ -19,7 +19,7 @@
             "open_issues": 411,
             "owner": "lively-community",
             "repo": "lively",
-            "stars": 20233,
+            "stars": 20245,
             "topics": [
               "csharp",
               "desktop",
@@ -67,7 +67,7 @@
             "open_issues": 473,
             "owner": "0x7c13",
             "repo": "Notepads",
-            "stars": 10376,
+            "stars": 10379,
             "topics": [
               "app",
               "diff-viewer",
@@ -103,7 +103,7 @@
             "open_issues": 19,
             "owner": "namazso",
             "repo": "SecureUxTheme",
-            "stars": 3157,
+            "stars": 3156,
             "topics": [
               "customization",
               "ricing",
@@ -140,10 +140,10 @@
             "language": "C++",
             "license": "GPL-3.0",
             "last_commit": "2026-11-24T23:31:47Z",
-            "open_issues": 316,
+            "open_issues": 317,
             "owner": "TranslucentTB",
             "repo": "TranslucentTB",
-            "stars": 21001,
+            "stars": 21013,
             "topics": [
               "acrylic",
               "aero",
@@ -178,11 +178,11 @@
             "id": 100060912,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-27T03:04:38Z",
-            "open_issues": 1801,
+            "last_commit": "2026-11-28T03:04:04Z",
+            "open_issues": 1799,
             "owner": "microsoft",
             "repo": "terminal",
-            "stars": 105528,
+            "stars": 105552,
             "topics": [
               "cmd",
               "command-line",
@@ -231,7 +231,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:56:31.527Z",
+    "last_updated": "2026-11-29T01:36:22.894Z",
     "original_repository_info": {
       "archived": false,
       "description": "💻 List of awesome programs and tweaks for Windows, macOS and Linux.",
