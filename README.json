@@ -16,10 +16,10 @@
             "language": "C#",
             "license": "GPL-3.0",
             "last_commit": "2026-09-30T16:49:36Z",
-            "open_issues": 411,
+            "open_issues": 413,
             "owner": "lively-community",
             "repo": "lively",
-            "stars": 20245,
+            "stars": 20257,
             "topics": [
               "csharp",
               "desktop",
@@ -64,10 +64,10 @@
             "language": "C#",
             "license": "MIT",
             "last_commit": "2026-11-28T02:15:55Z",
-            "open_issues": 473,
+            "open_issues": 474,
             "owner": "0x7c13",
             "repo": "Notepads",
-            "stars": 10379,
+            "stars": 10380,
             "topics": [
               "app",
               "diff-viewer",
@@ -140,10 +140,10 @@
             "language": "C++",
             "license": "GPL-3.0",
             "last_commit": "2026-11-24T23:31:47Z",
-            "open_issues": 317,
+            "open_issues": 319,
             "owner": "TranslucentTB",
             "repo": "TranslucentTB",
-            "stars": 21013,
+            "stars": 21032,
             "topics": [
               "acrylic",
               "aero",
@@ -179,10 +179,10 @@
             "language": "C++",
             "license": "MIT",
             "last_commit": "2026-11-28T03:04:04Z",
-            "open_issues": 1799,
+            "open_issues": 1800,
             "owner": "microsoft",
             "repo": "terminal",
-            "stars": 105552,
+            "stars": 105558,
             "topics": [
               "cmd",
               "command-line",
@@ -231,7 +231,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T01:36:22.894Z",
+    "last_updated": "2026-11-30T02:11:37.370Z",
     "original_repository_info": {
       "archived": false,
       "description": "💻 List of awesome programs and tweaks for Windows, macOS and Linux.",
